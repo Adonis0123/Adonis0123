@@ -1,11 +1,11 @@
 [
   {
-    "name": "npm-release-guide",
-    "repo": "Adonis0123/npm-release-guide",
+    "name": "stars",
+    "repo": "Adonis0123/stars",
     "demo": null,
-    "summary": "Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文)",
+    "summary": "My GitHub stars and tech posts from X, sorted by starsieve",
     "tech": [],
-    "updatedAt": "2026-11-24T08:42:00.000Z"
+    "updatedAt": "2026-11-28T00:19:18.000Z"
   },
   {
     "name": "network-portal",
@@ -13,6 +13,6 @@
     "demo": null,
     "summary": "Offline network diagnosis and an embeddable bilingual Network portal",
     "tech": [],
-    "updatedAt": "2026-11-24T08:38:04.000Z"
+    "updatedAt": "2026-11-24T16:06:29.000Z"
   }
 ]
