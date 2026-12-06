@@ -64,7 +64,6 @@ const FEATURED_REPOS = (process.env.FIXED_FEATURED_REPOS ||
     "agent-env",
     "adonis-skills",
     "hermes-kit",
-    "adonis-pi",
     "gemini-chrome-autoinstall",
   ]
     .map((name) => `${PROFILE_USERNAME}/${name}`)
@@ -93,7 +92,7 @@ const NPM_BADGE_PACKAGES = ["sideby"];
 const SKILL_OF_WEEK_REPO =
   process.env.SKILL_OF_WEEK_REPO || `${PROFILE_USERNAME}/adonis-skills`;
 
-const AGENT_HOSTS = ["Claude Code", "Codex", "Cursor", "Hermes", "pi"];
+const AGENT_HOSTS = ["Claude Code", "Codex", "Cursor", "Hermes"];
 
 // Only `skills/<name>/SKILL.md` counts as a published skill; copies under
 // `.agents/` or `.claude/` are repo-internal tooling.

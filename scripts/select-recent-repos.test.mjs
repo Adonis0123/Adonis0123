@@ -35,7 +35,6 @@ describe("isQualityCandidate", () => {
       "agent-env",
       "adonis-skills",
       "hermes-kit",
-      "adonis-pi",
       "gemini-chrome-autoinstall",
     ]) {
       assert.equal(isQualityCandidate(repo(name)), false, name);
@@ -99,7 +98,7 @@ describe("renderStatsMarkdown", () => {
 
     assert.match(markdown, /^<p align="center">/);
     assert.match(markdown, /<b>35<\/b> published skills/);
-    assert.match(markdown, /Claude Code · Codex · Cursor · Hermes · pi/);
+    assert.match(markdown, /Claude Code · Codex · Cursor · Hermes/);
     assert.match(markdown, /<b>341<\/b> public commits in the last 30 days/);
   });
 });
@@ -174,10 +173,10 @@ describe("selectShippedCommits", () => {
     const commits = [
       commit("adonis-skills", "🔄 chore(sync): export latest private changes", "2026-10-02T10:00:00Z"),
       commit("Adonis0123", "✨ feat(profile): redesign README", "2026-10-02T09:00:00Z"),
-      commit("adonis-pi", "chore(profile): refresh profile data", "2026-10-02T08:00:00Z"),
+      commit("agent-env", "chore(profile): refresh profile data", "2026-10-02T08:00:00Z"),
       commit("nookmark", "Merge branch 'main' of github.com:x", "2026-10-02T07:00:00Z"),
       commit("adonis-skills", "🐛 fix(commit-push): recover once", "2026-09-30T00:00:00Z"),
-      commit("adonis-pi", "✨ feat(mcp): switch to the built-in client", "2026-10-01T00:00:00Z"),
+      commit("agent-env", "✨ feat(mcp): switch to the built-in client", "2026-10-01T00:00:00Z"),
       commit("hermes-kit", "📝 docs: update install guide", "2026-09-29T00:00:00Z"),
     ];
 
@@ -192,16 +191,16 @@ describe("renderShippedMarkdown", () => {
   it("renders repo name, linked subject and date", () => {
     const markdown = renderShippedMarkdown([
       {
-        repo: "Adonis0123/adonis-pi",
+        repo: "Adonis0123/agent-env",
         subject: "✨ feat(mcp): use [builtin] client",
-        url: "https://github.com/Adonis0123/adonis-pi/commit/abc",
+        url: "https://github.com/Adonis0123/agent-env/commit/abc",
         date: "2026-10-01T12:00:00Z",
       },
     ]);
 
     assert.equal(
       markdown,
-      "- `adonis-pi` [✨ feat(mcp): use \\[builtin\\] client](https://github.com/Adonis0123/adonis-pi/commit/abc) · 2026-10-01",
+      "- `agent-env` [✨ feat(mcp): use \\[builtin\\] client](https://github.com/Adonis0123/agent-env/commit/abc) · 2026-10-01",
     );
   });
 

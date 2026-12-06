@@ -7,7 +7,7 @@
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <b>44</b> published skills · runs in Claude Code · Codex · Cursor · Hermes · pi · <b>324</b> public commits in the last 30 days
+  <b>44</b> published skills · runs in Claude Code · Codex · Cursor · Hermes · <b>324</b> public commits in the last 30 days
 </p>
 <!-- PROFILE_STATS:END -->
 
@@ -37,14 +37,14 @@ npm i -g sideby && sideby new claude work && sideby ui --background
 
 <a href="https://github.com/Adonis0123/agent-env/stargazers"><img src="./assets/badges/agent-env-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/agent-env/commits"><img src="./assets/badges/agent-env-last-commit.svg" alt="Last commit" /></a>
 
-One manifest for the rules and skills of every AI agent I run: Claude Code, Codex, Grok, pi, Cursor, Hermes and cloud chat bots. It ships them as plugins with a visibility (public, personal, company or local), scans public and personal ones for home paths, emails and secrets before they are written, and `bin/agent-env doctor` checks every machine against the manifest. It also builds [agent-plugin-public](https://github.com/Adonis0123/agent-plugin-public), the plugin of shared rules and general skills you can install directly.
+One manifest for the rules and skills of every AI agent I run: Claude Code, Codex, Grok, Cursor, Hermes and cloud chat bots. It ships them as plugins with a visibility (public, personal, company or local), scans public and personal ones for home paths, emails and secrets before they are written, and `bin/agent-env doctor` checks every machine against the manifest. It also builds [agent-plugin-public](https://github.com/Adonis0123/agent-plugin-public), the plugin of shared rules and general skills you can install directly.
 
 ```bash
 git clone https://github.com/Adonis0123/agent-env.git && cd agent-env
 bin/agent-env check --manifest examples/demo/manifest/habits.toml
 ```
 
-How my skill, plugin and pi projects fit together:
+How my skill and plugin projects fit together:
 
 ```mermaid
 flowchart LR
@@ -56,7 +56,6 @@ flowchart LR
   SK --> HOSTS["Claude Code · Codex<br/>Grok Build · Cursor<br/>Hermes"]
   HK --> HOSTS
   PUB --> HOSTS
-  PI["adonis-pi"] --> P["pi"]
 ```
 
 ### [adonis-skills](https://github.com/Adonis0123/adonis-skills)
@@ -77,17 +76,6 @@ Plugins, skills and field notes for running [Hermes Agent](https://github.com/No
 
 ```bash
 hermes skills tap add Adonis0123/hermes-kit
-```
-
-### [adonis-pi](https://github.com/Adonis0123/adonis-pi)
-
-<a href="https://github.com/Adonis0123/adonis-pi/stargazers"><img src="./assets/badges/adonis-pi-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/adonis-pi/commits"><img src="./assets/badges/adonis-pi-last-commit.svg" alt="Last commit" /></a>
-
-A Pi Package that brings my Claude Code habits to [pi](https://github.com/earendil-works/pi) without forking it: a permission gate, attention notifications, a Claude Code–compatible `AskUserQuestion` tool and the `pin` multi-account launcher.
-
-```bash
-git clone https://github.com/Adonis0123/adonis-pi && export PATH="$PWD/adonis-pi/bin:$PATH"
-pin setup 1
 ```
 
 ### [gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)
@@ -146,7 +134,7 @@ The newest release of each featured project, refreshed weekly.
 ## About Me
 
 - Day job: frontend engineering with React, TypeScript, and Next.js.
-- Side focus: multi-account management, environment sync, reusable skills, and browser/CLI utilities for coding agents (Claude Code, Codex, Grok Build, Cursor, Hermes, and pi).
+- Side focus: multi-account management, environment sync, reusable skills, and browser/CLI utilities for coding agents (Claude Code, Codex, Grok Build, Cursor, and Hermes).
 - Notes & write-ups: [TIL Garden](https://adonis-til.mintlify.app).
 
 ## Tech Stack
@@ -162,7 +150,7 @@ The newest release of each featured project, refreshed weekly.
 
 ### AI Agent Tooling
 
-- Claude Code, Codex, Cursor, Grok Build, Hermes Agent, pi
+- Claude Code, Codex, Cursor, Grok Build, Hermes Agent
 - Agent skills (`SKILL.md`), plugins, MCP servers
 
 ### Languages & Markup
