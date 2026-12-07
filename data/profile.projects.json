@@ -1,18 +1,18 @@
 [
   {
+    "name": "network-portal",
+    "repo": "Adonis0123/network-portal",
+    "demo": null,
+    "summary": "Offline network diagnosis and an embeddable bilingual Network portal",
+    "tech": [],
+    "updatedAt": "2026-12-01T06:46:13.000Z"
+  },
+  {
     "name": "stars",
     "repo": "Adonis0123/stars",
     "demo": null,
     "summary": "My GitHub stars and tech posts from X, sorted by starsieve",
     "tech": [],
     "updatedAt": "2026-11-28T00:19:18.000Z"
-  },
-  {
-    "name": "network-portal",
-    "repo": "Adonis0123/network-portal",
-    "demo": null,
-    "summary": "Offline network diagnosis and an embeddable bilingual Network portal",
-    "tech": [],
-    "updatedAt": "2026-11-24T16:06:29.000Z"
   }
 ]

@@ -7,7 +7,7 @@
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <b>44</b> published skills · runs in Claude Code · Codex · Cursor · Hermes · <b>324</b> public commits in the last 30 days
+  <b>43</b> published skills · runs in Claude Code · Codex · Cursor · Hermes · <b>405</b> public commits in the last 30 days
 </p>
 <!-- PROFILE_STATS:END -->
 
@@ -93,10 +93,10 @@ curl -fsSL https://raw.githubusercontent.com/Adonis0123/gemini-chrome-autoinstal
 A different skill from [adonis-skills](https://github.com/Adonis0123/adonis-skills) every week.
 
 <!-- SKILL_OF_WEEK:START -->
-**[task-completion-loop](https://github.com/Adonis0123/adonis-skills/tree/HEAD/skills/task-completion-loop)** — Execute a full named plan/spec end-to-end with ledger, Goal, review, architecture hardening & blind audit.
+**[commit-push](https://github.com/Adonis0123/adonis-skills/tree/HEAD/skills/commit-push)** — Commit and push one inspected change set to non-CNB remotes with emoji Conventional Commit.
 
 ```bash
-npx skills add adonis0123/adonis-skills --skill task-completion-loop
+npx skills add adonis0123/adonis-skills --skill commit-push
 ```
 <!-- SKILL_OF_WEEK:END -->
 
@@ -105,11 +105,11 @@ npx skills add adonis0123/adonis-skills --skill task-completion-loop
 My latest public commits, refreshed weekly.
 
 <!-- SHIPPED_THIS_WEEK:START -->
-- `sideby` [✨ feat(orca): support Orca Chat mode for agy AI tasks and history](https://github.com/Adonis0123/sideby/commit/43a135999d7883c0f1546a8cbebfae909f59f217) · 2026-11-30
-- `sideby` [✨ feat(grok): link shared AGENTS.md across Grok accounts](https://github.com/Adonis0123/sideby/commit/5aab766fc8b70bde33d3154957ca3c206924d8ce) · 2026-11-30
-- `agent-env` [✨ feat(hub): add hub export command and hosts.json v1 contract](https://github.com/Adonis0123/agent-env/commit/bb9f026508a3d864ea25eddad667a967e2a8f44f) · 2026-11-30
-- `sideby` [🔖 chore(release): v0.52.0](https://github.com/Adonis0123/sideby/commit/d2d31d927b38e6f6b0f9fc28bedb3179251e4bd8) · 2026-11-30
-- `sideby` [✨ feat(orca): add opt-in auto-tag for new Antigravity Chat tabs](https://github.com/Adonis0123/sideby/commit/c186886b43c7cf18b84a0900d7a414d0f5b5bc6a) · 2026-11-30
+- `sideby` [🔖 chore(release): v0.65.4](https://github.com/Adonis0123/sideby/commit/7f944806907f2af92c2e935244b7af01d7b1de10) · 2026-12-07
+- `sideby` [⚡️ perf(orca): cache orca-shim probes, skip full binary reads, and throttle plugin refreshes](https://github.com/Adonis0123/sideby/commit/a37cb64f0f7e6608d43ea0424367e40e06956479) · 2026-12-07
+- `sideby` [✅ test: cut the suite from 2264 to 1407 cases without losing a check](https://github.com/Adonis0123/sideby/commit/0c863d63563d6cc844c646bc68d06a1323deccf2) · 2026-12-07
+- `sideby` [🐛 fix(release): return null when the common git dir is missing](https://github.com/Adonis0123/sideby/commit/9071f011c63a52386d841b4210566bf866e85f6e) · 2026-12-07
+- `adonis-skills` [✨ feat(worktree-guard): deny checking out the default branch inside a linked worktree](https://github.com/Adonis0123/adonis-skills/commit/69efbd89c5a865f2f74cabc1eca712b24883a91e) · 2026-12-07
 <!-- SHIPPED_THIS_WEEK:END -->
 
 ## More Projects
@@ -117,8 +117,8 @@ My latest public commits, refreshed weekly.
 Auto-selected every week from my most recently pushed public repositories.
 
 <!-- RECENT_REPOS:START -->
+- **[network-portal](https://github.com/Adonis0123/network-portal)** - Offline network diagnosis and an embeddable bilingual Network portal (Last update: 2026-12-01)
 - **[stars](https://github.com/Adonis0123/stars)** - My GitHub stars and tech posts from X, sorted by starsieve (Last update: 2026-11-28)
-- **[network-portal](https://github.com/Adonis0123/network-portal)** - Offline network diagnosis and an embeddable bilingual Network portal (Last update: 2026-11-24)
 <!-- RECENT_REPOS:END -->
 
 ## Latest Releases
@@ -126,7 +126,7 @@ Auto-selected every week from my most recently pushed public repositories.
 The newest release of each featured project, refreshed weekly.
 
 <!-- LATEST_RELEASES:START -->
-- **[sideby](https://github.com/Adonis0123/sideby)** [v0.52.0](https://github.com/Adonis0123/sideby/releases/tag/v0.52.0) · 2026-11-30
+- **[sideby](https://github.com/Adonis0123/sideby)** [v0.65.4](https://github.com/Adonis0123/sideby/releases/tag/v0.65.4) · 2026-12-07
 - **[gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)** [v0.6.10](https://github.com/Adonis0123/gemini-chrome-autoinstall/releases/tag/v0.6.10) · 2026-11-26
 - **[agent-env](https://github.com/Adonis0123/agent-env)** [v0.1.0](https://github.com/Adonis0123/agent-env/releases/tag/v0.1.0) · 2026-11-10
 <!-- LATEST_RELEASES:END -->
