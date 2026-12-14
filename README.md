@@ -39,11 +39,11 @@ npm i -g sideby && sideby new claude work && sideby ui --background
 
 A macOS menu bar app for selecting words from screenshots and translating text in place. Capture a rail ticket, click the booking code, and press Return to copy just that code.
 
-[Shortcuts](https://github.com/Adonis0123/glossa#shortcuts) · [简体中文](https://github.com/Adonis0123/glossa/blob/main/README.zh-CN.md)
+[Install](https://github.com/Adonis0123/glossa#install) · [Shortcuts](https://github.com/Adonis0123/glossa#shortcuts) · [简体中文](https://github.com/Adonis0123/glossa/blob/main/README.zh-CN.md)
 
 <p>
   <a href="https://github.com/Adonis0123/glossa">
-    <img width="640" src="https://raw.githubusercontent.com/Adonis0123/glossa/main/docs/images/select-en.png" alt="A rail ticket in Glossa with only the booking code MAPLE42 selected while the rest stays visible." />
+    <img width="640" src="https://raw.githubusercontent.com/Adonis0123/glossa/refs/heads/main/docs/images/select-en.jpg" alt="A red train beside a glacier lake on a Vancouver to Jasper ticket, with Glossa highlighting only the booking code MAPLE42" />
   </a>
 </p>
 
