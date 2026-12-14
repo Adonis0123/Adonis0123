@@ -61,6 +61,7 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const FEATURED_REPOS = (process.env.FIXED_FEATURED_REPOS ||
   [
     "sideby",
+    "glossa",
     "agent-env",
     "adonis-skills",
     "hermes-kit",

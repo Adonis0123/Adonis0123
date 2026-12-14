@@ -33,6 +33,20 @@ npm i -g sideby && sideby new claude work && sideby ui --background
 </a>
 </p>
 
+### [Glossa](https://github.com/Adonis0123/glossa)
+
+<a href="https://github.com/Adonis0123/glossa/stargazers"><img src="./assets/badges/glossa-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/glossa/commits"><img src="./assets/badges/glossa-last-commit.svg" alt="Last commit" /></a>
+
+A macOS menu bar app for selecting words from screenshots and translating text in place. Capture a rail ticket, click the booking code, and press Return to copy just that code.
+
+[Shortcuts](https://github.com/Adonis0123/glossa#shortcuts) · [简体中文](https://github.com/Adonis0123/glossa/blob/main/README.zh-CN.md)
+
+<p>
+  <a href="https://github.com/Adonis0123/glossa">
+    <img width="640" src="https://raw.githubusercontent.com/Adonis0123/glossa/main/docs/images/select-en.png" alt="A rail ticket in Glossa with only the booking code MAPLE42 selected while the rest stays visible." />
+  </a>
+</p>
+
 ### [agent-env](https://github.com/Adonis0123/agent-env)
 
 <a href="https://github.com/Adonis0123/agent-env/stargazers"><img src="./assets/badges/agent-env-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/agent-env/commits"><img src="./assets/badges/agent-env-last-commit.svg" alt="Last commit" /></a>
