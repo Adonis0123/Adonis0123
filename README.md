@@ -7,7 +7,7 @@
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <b>44</b> published skills · runs in Claude Code · Codex · Grok Build · Cursor · Hermes · <b>476</b> public commits in the last 30 days
+  <b>44</b> published skills · runs in Claude Code · Codex · Grok Build · Cursor · Hermes · <b>480</b> public commits in the last 30 days
 </p>
 <!-- PROFILE_STATS:END -->
 
@@ -127,11 +127,11 @@ npx skills add adonis0123/adonis-skills --skill weekly-report
 My latest public commits, refreshed weekly.
 
 <!-- SHIPPED_THIS_WEEK:START -->
+- `sideby` [🐛 fix(agy): handle Orca isolated slots and discovery probes in sideby run](https://github.com/Adonis0123/sideby/commit/7f01be7127152c6eadab984ee873e804b44bf4cb) · 2026-12-18
+- `glossa` [✨ feat(windows): add retranslation, local image opening, and capture fixes](https://github.com/Adonis0123/glossa/commit/61c434345a8e7bd6023b1d1451ca1fefdf0ffb84) · 2026-12-18
+- `orca-bots` [✨ feat(install): auto-replace Orca starter templates and document bot setup](https://github.com/Adonis0123/orca-bots/commit/d1d63b5ab24d666bb049d70526442a2e25b4bed4) · 2026-12-18
 - `adonis-skills` [✨ feat(github-repo-launch): add open-source GitHub repo launch and audit skill](https://github.com/Adonis0123/adonis-skills/commit/b884c1925b0847b44669c2eb0e6a456e623f8e07) · 2026-12-18
 - `glossa` [✨ feat(macos): retranslate text and images and improve capture and setup](https://github.com/Adonis0123/glossa/commit/7a693abe662107b50765199e1f61d2536446cc78) · 2026-12-18
-- `typepilot` [✨ feat(macos): add settings page for startup, accessibility and updates](https://github.com/Adonis0123/typepilot/commit/823876611fb5e95c86253de9cb8f92e75436740c) · 2026-12-18
-- `orca-bots` [📝 docs: add copy-paste AI agent install prompts and real repo URLs](https://github.com/Adonis0123/orca-bots/commit/fa56f1f70ac5b29c8e5f2293c15b101193d75e7d) · 2026-12-18
-- `orca-bots` [🎉 feat: initial open-source release of orca-bots blueprints](https://github.com/Adonis0123/orca-bots/commit/f2ef969f0f67508b3e81df6b180f2e07a6147d6c) · 2026-12-18
 <!-- SHIPPED_THIS_WEEK:END -->
 
 ## More Projects
