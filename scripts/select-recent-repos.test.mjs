@@ -32,6 +32,7 @@ describe("isQualityCandidate", () => {
   it("excludes every default featured repo", () => {
     for (const name of [
       "sideby",
+      "motion-craft-lab",
       "glossa",
       "typepilot",
       "agent-env",
@@ -39,6 +40,12 @@ describe("isQualityCandidate", () => {
       "hermes-kit",
       "gemini-chrome-autoinstall",
     ]) {
+      assert.equal(isQualityCandidate(repo(name)), false, name);
+    }
+  });
+
+  it("excludes automated feed and generated plugin repos by default", () => {
+    for (const name of ["stars", "agent-plugin-public"]) {
       assert.equal(isQualityCandidate(repo(name)), false, name);
     }
   });
@@ -100,7 +107,7 @@ describe("renderStatsMarkdown", () => {
 
     assert.match(markdown, /^<p align="center">/);
     assert.match(markdown, /<b>35<\/b> published skills/);
-    assert.match(markdown, /Claude Code · Codex · Cursor · Hermes/);
+    assert.match(markdown, /Claude Code · Codex · Grok Build · Cursor · Hermes/);
     assert.match(markdown, /<b>341<\/b> public commits in the last 30 days/);
   });
 });
@@ -176,6 +183,7 @@ describe("selectShippedCommits", () => {
       commit("adonis-skills", "🔄 chore(sync): export latest private changes", "2026-10-02T10:00:00Z"),
       commit("Adonis0123", "✨ feat(profile): redesign README", "2026-10-02T09:00:00Z"),
       commit("agent-env", "chore(profile): refresh profile data", "2026-10-02T08:00:00Z"),
+      commit("other-repo", "starsieve: publish 2026-12-18 (507 public Items) (#14)", "2026-10-02T07:30:00Z"),
       commit("nookmark", "Merge branch 'main' of github.com:x", "2026-10-02T07:00:00Z"),
       commit("adonis-skills", "🐛 fix(commit-push): recover once", "2026-09-30T00:00:00Z"),
       commit("agent-env", "✨ feat(mcp): switch to the built-in client", "2026-10-01T00:00:00Z"),

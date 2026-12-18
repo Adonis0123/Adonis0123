@@ -1,16 +1,17 @@
 [
   {
-    "name": "stars",
-    "repo": "Adonis0123/stars",
+    "name": "orca-bots",
+    "repo": "Adonis0123/orca-bots",
     "demo": null,
-    "summary": "My GitHub stars and tech posts from X, sorted by starsieve",
+    "summary": "Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow.",
     "tech": [
+      "agent-skills",
       "ai-agents",
-      "awesome-list",
-      "developer-tools",
-      "github-stars"
+      "claude-code",
+      "codex",
+      "coding-agents"
     ],
-    "updatedAt": "2026-12-18T00:18:56.000Z"
+    "updatedAt": "2026-12-18T07:38:29.000Z"
   },
   {
     "name": "npm-release-guide",
@@ -25,5 +26,19 @@
       "semantic-versioning"
     ],
     "updatedAt": "2026-12-16T13:36:24.000Z"
+  },
+  {
+    "name": "macos-app-kit",
+    "repo": "Adonis0123/macos-app-kit",
+    "demo": null,
+    "summary": "Reusable Golden Path skills & scripts for building, signing, previewing, and releasing native macOS apps outside Xcode",
+    "tech": [
+      "agent-skills",
+      "claude-code-plugin",
+      "code-signing",
+      "homebrew-cask",
+      "macos"
+    ],
+    "updatedAt": "2026-12-16T09:27:16.000Z"
   }
 ]

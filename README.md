@@ -2,12 +2,12 @@
 
 <p align="center">
   Frontend engineer based in Shenzhen (React · TypeScript).<br />
-  Building CLI tools and workflows for coding agents, plus native macOS &amp; Windows utilities.
+  Building coding-agent workflows, interactive UI studies, and native macOS &amp; Windows utilities.
 </p>
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <b>43</b> published skills · runs in Claude Code · Codex · Cursor · Hermes · <b>468</b> public commits in the last 30 days
+  <b>44</b> published skills · runs in Claude Code · Codex · Grok Build · Cursor · Hermes · <b>476</b> public commits in the last 30 days
 </p>
 <!-- PROFILE_STATS:END -->
 
@@ -33,9 +33,23 @@ npm i -g sideby && sideby new claude work && sideby ui --background
 </a>
 </p>
 
+### [Motion Craft Lab](https://github.com/Adonis0123/motion-craft-lab)
+
+<a href="https://github.com/Adonis0123/motion-craft-lab/stargazers"><img src="./assets/badges/motion-craft-lab-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/motion-craft-lab/commits"><img src="./assets/badges/motion-craft-lab-last-commit.svg" alt="Last commit" /></a>
+
+Interactive 1:1 React 19 &amp; Motion engineering studies of 16 micro-interactions, with physics-accurate 0.4× slow motion, per-card anatomy notes, inline source drawers, and URL hash deep-linking.
+
+[Live Demo](https://adonis0123.github.io/motion-craft-lab/) · [Repository](https://github.com/Adonis0123/motion-craft-lab) · [简体中文](https://github.com/Adonis0123/motion-craft-lab/blob/main/README.zh-CN.md)
+
+<p>
+  <a href="https://adonis0123.github.io/motion-craft-lab/">
+    <img width="640" src="https://raw.githubusercontent.com/Adonis0123/motion-craft-lab/main/docs/preview.png" alt="Motion Craft Lab gallery showcasing 16 interactive React and Motion micro-interaction studies" />
+  </a>
+</p>
+
 ### [Glossa](https://github.com/Adonis0123/glossa)
 
-<a href="https://github.com/Adonis0123/glossa/stargazers"><img src="./assets/badges/glossa-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/glossa/commits"><img src="./assets/badges/glossa-last-commit.svg" alt="Last commit" /></a>
+<a href="https://github.com/Adonis0123/glossa/releases"><img src="./assets/badges/glossa-release.svg" alt="Latest release" /></a> <a href="https://github.com/Adonis0123/glossa/commits"><img src="./assets/badges/glossa-last-commit.svg" alt="Last commit" /></a>
 
 A native translator for Windows and macOS with F5 word lookup in context, in-place screenshot translation, on-device OCR, and offline language packs. Capture a rail ticket, click the booking code, and press Enter/Return to copy just that code.
 
@@ -49,7 +63,7 @@ A native translator for Windows and macOS with F5 word lookup in context, in-pla
 
 ### [TypePilot](https://github.com/Adonis0123/typepilot)
 
-<a href="https://github.com/Adonis0123/typepilot/stargazers"><img src="./assets/badges/typepilot-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/typepilot/commits"><img src="./assets/badges/typepilot-last-commit.svg" alt="Last commit" /></a>
+<a href="https://github.com/Adonis0123/typepilot/releases"><img src="./assets/badges/typepilot-release.svg" alt="Latest release" /></a> <a href="https://github.com/Adonis0123/typepilot/commits"><img src="./assets/badges/typepilot-last-commit.svg" alt="Last commit" /></a>
 
 A native input method switcher for Windows and macOS that remembers your input source per app — and lets you use English in Chrome's address bar while keeping Chinese on web pages. Built with a shared Rust core, zero polling, and an independent settings window.
 
@@ -61,18 +75,26 @@ A native input method switcher for Windows and macOS that remembers your input s
   </a>
 </p>
 
-### [agent-env](https://github.com/Adonis0123/agent-env)
+### [adonis-skills](https://github.com/Adonis0123/adonis-skills)
 
-<a href="https://github.com/Adonis0123/agent-env/stargazers"><img src="./assets/badges/agent-env-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/agent-env/commits"><img src="./assets/badges/agent-env-last-commit.svg" alt="Last commit" /></a>
+<a href="https://github.com/Adonis0123/adonis-skills/stargazers"><img src="./assets/badges/adonis-skills-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/adonis-skills/commits"><img src="./assets/badges/adonis-skills-last-commit.svg" alt="Last commit" /></a>
 
-One manifest for the rules and skills of every AI agent I run: Claude Code, Codex, Grok, Cursor, Hermes and cloud chat bots. It ships them as plugins with a visibility (public, personal, company or local), scans public and personal ones for home paths, emails and secrets before they are written, and `bin/agent-env doctor` checks every machine against the manifest. It also builds [agent-plugin-public](https://github.com/Adonis0123/agent-plugin-public), the plugin of shared rules and general skills you can install directly.
+Agent-agnostic skills for coding agents: review loops, workflow gates, MCP setup, Git delivery and local environment audits. Works in Claude Code, Codex, Grok Build, Cursor, Hermes or any agent that reads `SKILL.md`. · [Live site](https://adonis-skills.vercel.app/)
 
 ```bash
-git clone https://github.com/Adonis0123/agent-env.git && cd agent-env
-bin/agent-env check --manifest examples/demo/manifest/habits.toml
+npx skills add adonis0123/adonis-skills --list
 ```
 
-How my skill and plugin projects fit together:
+## Agent & Browser Ecosystem
+
+| Project | What it does | Status |
+| --- | --- | --- |
+| **[gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)** | Self-healing wrapper keeping [Gemini-in-Chrome](https://github.com/appsail/Gemini-in-Chrome) working after Chrome updates (macOS &amp; Windows) | <a href="https://github.com/Adonis0123/gemini-chrome-autoinstall/stargazers"><img src="./assets/badges/gemini-chrome-autoinstall-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/gemini-chrome-autoinstall/releases"><img src="./assets/badges/gemini-chrome-autoinstall-release.svg" alt="Latest release" /></a> |
+| **[agent-env](https://github.com/Adonis0123/agent-env)** | One manifest for rules &amp; skills across Claude Code, Codex, Grok, Cursor and Hermes; builds [agent-plugin-public](https://github.com/Adonis0123/agent-plugin-public) with privacy scanning | <a href="https://github.com/Adonis0123/agent-env/commits"><img src="./assets/badges/agent-env-last-commit.svg" alt="Last commit" /></a> |
+| **[hermes-kit](https://github.com/Adonis0123/hermes-kit)** | Plugins, skills and field notes for [Hermes Agent](https://github.com/NousResearch/hermes-agent) (`hermes skills tap add Adonis0123/hermes-kit`) | <a href="https://github.com/Adonis0123/hermes-kit/commits"><img src="./assets/badges/hermes-kit-last-commit.svg" alt="Last commit" /></a> |
+
+<details>
+<summary>How my skill and plugin projects fit together</summary>
 
 ```mermaid
 flowchart LR
@@ -86,45 +108,17 @@ flowchart LR
   PUB --> HOSTS
 ```
 
-### [adonis-skills](https://github.com/Adonis0123/adonis-skills)
-
-<a href="https://github.com/Adonis0123/adonis-skills/stargazers"><img src="./assets/badges/adonis-skills-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/adonis-skills/commits"><img src="./assets/badges/adonis-skills-last-commit.svg" alt="Last commit" /></a>
-
-Agent-agnostic skills for coding agents: review loops, workflow gates, MCP setup, Git delivery and local environment audits. Works in Claude Code, Codex, Cursor, Hermes or any agent that reads `SKILL.md`. · [Live site](https://adonis-skills.vercel.app/)
-
-```bash
-npx skills add adonis0123/adonis-skills --list
-```
-
-### [hermes-kit](https://github.com/Adonis0123/hermes-kit)
-
-<a href="https://github.com/Adonis0123/hermes-kit/stargazers"><img src="./assets/badges/hermes-kit-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/hermes-kit/commits"><img src="./assets/badges/hermes-kit-last-commit.svg" alt="Last commit" /></a>
-
-Plugins, skills and field notes for running [Hermes Agent](https://github.com/NousResearch/hermes-agent) day to day, plus docs for a patched Hermes fork. The skills also install into Claude Code and Codex.
-
-```bash
-hermes skills tap add Adonis0123/hermes-kit
-```
-
-### [gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)
-
-<a href="https://github.com/Adonis0123/gemini-chrome-autoinstall/stargazers"><img src="./assets/badges/gemini-chrome-autoinstall-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/gemini-chrome-autoinstall/commits"><img src="./assets/badges/gemini-chrome-autoinstall-last-commit.svg" alt="Last commit" /></a> <a href="https://github.com/Adonis0123/gemini-chrome-autoinstall/releases"><img src="./assets/badges/gemini-chrome-autoinstall-release.svg" alt="Latest release" /></a>
-
-A self-healing wrapper that keeps [Gemini-in-Chrome](https://github.com/appsail/Gemini-in-Chrome) working after Chrome updates: it watches for version changes and repairs `Local State` only when it is safe to write. macOS and Windows.
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/Adonis0123/gemini-chrome-autoinstall/master/install.sh | bash
-```
+</details>
 
 ## Skill of the Week
 
 A different skill from [adonis-skills](https://github.com/Adonis0123/adonis-skills) every week.
 
 <!-- SKILL_OF_WEEK:START -->
-**[delete-comment](https://github.com/Adonis0123/adonis-skills/tree/HEAD/skills/delete-comment)** — Audit code comments (tautology/stale/excuse/decision/directive), prune noise, move decisions to ADRs, add comment ratchet.
+**[weekly-report](https://github.com/Adonis0123/adonis-skills/tree/HEAD/skills/weekly-report)** — Generate structured weekly reports from Git commit history across one or multiple repositories.
 
 ```bash
-npx skills add adonis0123/adonis-skills --skill delete-comment
+npx skills add adonis0123/adonis-skills --skill weekly-report
 ```
 <!-- SKILL_OF_WEEK:END -->
 
@@ -133,11 +127,11 @@ npx skills add adonis0123/adonis-skills --skill delete-comment
 My latest public commits, refreshed weekly.
 
 <!-- SHIPPED_THIS_WEEK:START -->
-- `typepilot` [♻️ refactor: separate platform sources and share the panel model](https://github.com/Adonis0123/typepilot/commit/2b1a377274eb26b36f3673d53c0d494eb4c84c53) · 2026-12-18
-- `adonis-skills` [📝 docs: remove catalog context, product brief, and UI contract](https://github.com/Adonis0123/adonis-skills/commit/177924344ac99424888074ece2f8d37a993fec44) · 2026-12-18
-- `stars` [starsieve: publish 2026-12-18 (507 public Items) (#14)](https://github.com/Adonis0123/stars/commit/e08b128e6f5f330361c0dce6ecfff39f94c91afe) · 2026-12-18
-- `typepilot` [✨ feat(windows): add startup and update controls to settings](https://github.com/Adonis0123/typepilot/commit/736df81ac55d9a19a0bf3f835a6f62d717d0bafd) · 2026-12-18
-- `glossa` [✨ feat(windows): verify and apply signed updates automatically](https://github.com/Adonis0123/glossa/commit/b96d78366c883fff1139d4786baaf5c054d951a7) · 2026-12-18
+- `adonis-skills` [✨ feat(github-repo-launch): add open-source GitHub repo launch and audit skill](https://github.com/Adonis0123/adonis-skills/commit/b884c1925b0847b44669c2eb0e6a456e623f8e07) · 2026-12-18
+- `glossa` [✨ feat(macos): retranslate text and images and improve capture and setup](https://github.com/Adonis0123/glossa/commit/7a693abe662107b50765199e1f61d2536446cc78) · 2026-12-18
+- `typepilot` [✨ feat(macos): add settings page for startup, accessibility and updates](https://github.com/Adonis0123/typepilot/commit/823876611fb5e95c86253de9cb8f92e75436740c) · 2026-12-18
+- `orca-bots` [📝 docs: add copy-paste AI agent install prompts and real repo URLs](https://github.com/Adonis0123/orca-bots/commit/fa56f1f70ac5b29c8e5f2293c15b101193d75e7d) · 2026-12-18
+- `orca-bots` [🎉 feat: initial open-source release of orca-bots blueprints](https://github.com/Adonis0123/orca-bots/commit/f2ef969f0f67508b3e81df6b180f2e07a6147d6c) · 2026-12-18
 <!-- SHIPPED_THIS_WEEK:END -->
 
 ## More Projects
@@ -145,8 +139,9 @@ My latest public commits, refreshed weekly.
 Auto-selected every week from my most recently pushed public repositories.
 
 <!-- RECENT_REPOS:START -->
-- **[stars](https://github.com/Adonis0123/stars)** - My GitHub stars and tech posts from X, sorted by starsieve (Tech: `ai-agents`, `awesome-list`, `developer-tools`, `github-stars` | Last update: 2026-12-18)
+- **[orca-bots](https://github.com/Adonis0123/orca-bots)** - Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow. (Tech: `agent-skills`, `ai-agents`, `claude-code`, `codex`, `coding-agents` | Last update: 2026-12-18)
 - **[npm-release-guide](https://github.com/Adonis0123/npm-release-guide)** - Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文) (Tech: `agent-skills`, `claude-code-plugin`, `npm`, `npm-publish`, `semantic-versioning` | Last update: 2026-12-16)
+- **[macos-app-kit](https://github.com/Adonis0123/macos-app-kit)** - Reusable Golden Path skills & scripts for building, signing, previewing, and releasing native macOS apps outside Xcode (Tech: `agent-skills`, `claude-code-plugin`, `code-signing`, `homebrew-cask`, `macos` | Last update: 2026-12-16)
 <!-- RECENT_REPOS:END -->
 
 ## Latest Releases
@@ -154,24 +149,28 @@ Auto-selected every week from my most recently pushed public repositories.
 The newest release of each featured project, refreshed weekly.
 
 <!-- LATEST_RELEASES:START -->
+- **[glossa](https://github.com/Adonis0123/glossa)** [v0.7.0](https://github.com/Adonis0123/glossa/releases/tag/v0.7.0) · 2026-12-18
+- **[typepilot](https://github.com/Adonis0123/typepilot)** [v0.2.0](https://github.com/Adonis0123/typepilot/releases/tag/v0.2.0) · 2026-12-18
 - **[gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)** [v0.6.11](https://github.com/Adonis0123/gemini-chrome-autoinstall/releases/tag/v0.6.11) · 2026-12-16
 - **[sideby](https://github.com/Adonis0123/sideby)** [v0.69.1](https://github.com/Adonis0123/sideby/releases/tag/v0.69.1) · 2026-12-16
-- **[glossa](https://github.com/Adonis0123/glossa)** [v0.6.0](https://github.com/Adonis0123/glossa/releases/tag/v0.6.0) · 2026-12-16
-- **[typepilot](https://github.com/Adonis0123/typepilot)** [v0.1.0](https://github.com/Adonis0123/typepilot/releases/tag/v0.1.0) · 2026-12-16
-- **[agent-env](https://github.com/Adonis0123/agent-env)** [v0.1.0](https://github.com/Adonis0123/agent-env/releases/tag/v0.1.0) · 2026-11-10
+- **[motion-craft-lab](https://github.com/Adonis0123/motion-craft-lab)** [v0.1.0](https://github.com/Adonis0123/motion-craft-lab/releases/tag/v0.1.0) · 2026-12-10
 <!-- LATEST_RELEASES:END -->
 
 ## About Me
 
 - Day job: frontend engineering with React, TypeScript, and Next.js.
-- Side focus: coding-agent workflows (multi-account management, environment sync, reusable skills for Claude Code, Codex, Grok Build, Cursor, and Hermes) and native macOS / Windows desktop utilities ([Glossa](https://github.com/Adonis0123/glossa), [TypePilot](https://github.com/Adonis0123/typepilot)).
-- Notes & write-ups: [TIL Garden](https://adonis-til.mintlify.app).
+- Side focus: coding-agent workflows (multi-account management, environment sync, reusable skills for Claude Code, Codex, Grok Build, Cursor, and Hermes), interactive UI studies ([Motion Craft Lab](https://github.com/Adonis0123/motion-craft-lab)), and native macOS / Windows desktop utilities ([Glossa](https://github.com/Adonis0123/glossa), [TypePilot](https://github.com/Adonis0123/typepilot)).
+- Notes &amp; curated links: [TIL Garden](https://adonis-til.mintlify.app) · [Stars Archive](https://adonis0123.github.io/stars/).
 
 ## Tech Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,vite,rust,swift,electron,githubactions,docker,vercel&theme=light" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Vite, Rust, Swift, Electron, GitHub Actions, Docker, Vercel" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,vite,rust,swift,cs,python,githubactions,vercel&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,vite,rust,swift,cs,python,githubactions,vercel&theme=light" />
+      <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,vite,rust,swift,cs,python,githubactions,vercel&theme=light" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Vite, Rust, Swift, C#, Python, GitHub Actions, Vercel" />
+    </picture>
   </a>
 </p>
 
@@ -185,17 +184,17 @@ The newest release of each featured project, refreshed weekly.
 
 ### Languages & Markup
 
-- TypeScript, JavaScript, Rust, Swift
+- TypeScript, JavaScript, Rust, Swift, C#, Python
 - HTML, CSS, Sass, Markdown, SVG, Regex
 
 ### Frameworks & Build
 
-- React, Next.js, Astro, Tailwind CSS
-- SwiftUI, Native Shell, Electron, Vite, Webpack, Express
+- React, Next.js, Motion, Astro, Tailwind CSS
+- SwiftUI, WPF / .NET, Native Shell, Vite, Webpack, Express
 
 ### Runtime & Tools
 
-- Node.js, Python, Git, VS Code, Figma
+- Node.js, Git, VS Code, Figma
 - GitHub, Cloudflare Workers
 
 ### Infra & DevOps
@@ -219,8 +218,8 @@ The newest release of each featured project, refreshed weekly.
 ## Contact
 
 <p align="left">
-  <a href="https://github.com/Adonis0123">
-    <img src="https://img.shields.io/badge/GitHub-Adonis0123-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  <a href="https://adonis-til.mintlify.app">
+    <img src="https://img.shields.io/badge/TIL%20Garden-Notes-00c4b4?style=for-the-badge&logo=bookstack&logoColor=white" alt="TIL Garden" />
   </a>
   <a href="mailto:adonis20210809@gmail.com">
     <img src="https://img.shields.io/badge/Email-adonis20210809@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />

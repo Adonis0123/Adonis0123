@@ -27,11 +27,11 @@ applyTo: '**'
 
 - Script fetches public repos via GitHub API, sorted by `pushed_at`.
 - Quality filter: excludes forks, archived, disabled, repos matching demo/tutorial/sandbox pattern, and repos without a README.
-- Fixed featured repos (`sideby`, `glossa`, `typepilot`, `agent-env`, `adonis-skills`, `hermes-kit`, `gemini-chrome-autoinstall`) and blocked repos are excluded from recent selection.
+- Fixed featured repos (`sideby`, `motion-craft-lab`, `glossa`, `typepilot`, `adonis-skills`, `agent-env`, `hermes-kit`, `gemini-chrome-autoinstall`) and blocked repos are excluded from recent selection.
 - Outputs top N repos to `data/profile.projects.json` and injects markdown into `README.md` between `<!-- RECENT_REPOS:START/END -->` markers (the "More Projects" section).
 - Falls back to `FALLBACK_REPOS` or placeholder entries if GitHub API is unreachable.
 - Also refreshes `<!-- PROFILE_STATS:START/END -->` (published skill count from `SKILL_REPOS` + public commits in the last 30 days via the commit search API) and `<!-- LATEST_RELEASES:START/END -->` (the latest published release of each fixed featured repo, newest first; repos without a release are skipped).
-- Also refreshes `<!-- SHIPPED_THIS_WEEK:START/END -->` (latest public commits from the last 7 days, dropping `chore(sync)`, `chore(profile)`, merges and blocked repos) and `<!-- SKILL_OF_WEEK:START/END -->` (one skill from `SKILL_OF_WEEK_REPO`, rotated by week number since the Unix epoch).
+- Also refreshes `<!-- SHIPPED_THIS_WEEK:START/END -->` (latest public commits from the last 7 days, dropping `chore(sync)`, `chore(profile)`, `starsieve: publish`, merges and blocked repos) and `<!-- SKILL_OF_WEEK:START/END -->` (one skill from `SKILL_OF_WEEK_REPO`, rotated by week number since the Unix epoch).
 - If any of these fetches fails, that block keeps its previous content.
 - Also writes badge SVGs with `badge-maker` into `assets/badges/`: `<repo>-stars.svg` and `<repo>-last-commit.svg` (default-branch commit date as `YYYY-MM-DD`) for every featured repo, `<repo>-release.svg` for `RELEASE_BADGE_REPOS`, and `<package>-npm.svg` for `NPM_BADGE_PACKAGES` (npm registry, fetched without the GitHub token). Each badge loads on its own; a failed fetch keeps that badge's previous SVG.
 - The workflow then runs `stats-organization/github-readme-stats-action@v2.1.0` twice to write `assets/cards/stats.svg` and `assets/cards/top-langs.svg`, with `fail_on_error` + `continue-on-error` so a failed card keeps the committed one.
@@ -64,10 +64,10 @@ applyTo: '**'
 | `GITHUB_TOKEN` | (empty) | GitHub API token for authenticated requests |
 | `PROFILE_USERNAME` | `Adonis0123` | GitHub username to fetch repos for |
 | `RECENT_REPO_COUNT` | `3` | Number of recent repos to display |
-| `FIXED_FEATURED_REPOS` | `Adonis0123/sideby,Adonis0123/glossa,Adonis0123/typepilot,Adonis0123/agent-env,Adonis0123/adonis-skills,Adonis0123/hermes-kit,Adonis0123/gemini-chrome-autoinstall` | Repos excluded from recent (already featured) |
+| `FIXED_FEATURED_REPOS` | `Adonis0123/sideby,Adonis0123/motion-craft-lab,Adonis0123/glossa,Adonis0123/typepilot,Adonis0123/adonis-skills,Adonis0123/agent-env,Adonis0123/hermes-kit,Adonis0123/gemini-chrome-autoinstall` | Repos excluded from recent (already featured) |
 | `SKILL_REPOS` | `Adonis0123/adonis-skills,Adonis0123/hermes-kit` | Repos whose `skills/<name>/SKILL.md` files are counted in the stats line |
 | `LATEST_RELEASES_COUNT` | `5` | Number of releases in Latest Releases |
 | `SHIPPED_COUNT` | `5` | Number of commits in Shipped This Week |
 | `SKILL_OF_WEEK_REPO` | `Adonis0123/adonis-skills` | Repo whose `skills/<name>/SKILL.md` entries rotate in Skill of the Week |
-| `BLOCKED_REPOS` | `Adonis0123/Adonis0123` | Repos always excluded |
+| `BLOCKED_REPOS` | `Adonis0123/adonis-github-profile,Adonis0123/Adonis0123,Adonis0123/stars,Adonis0123/agent-plugin-public` | Repos always excluded |
 | `FALLBACK_REPOS` | (empty) | Comma-separated fallback repos when API fails |

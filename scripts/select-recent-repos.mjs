@@ -61,10 +61,11 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const FEATURED_REPOS = (process.env.FIXED_FEATURED_REPOS ||
   [
     "sideby",
+    "motion-craft-lab",
     "glossa",
     "typepilot",
-    "agent-env",
     "adonis-skills",
+    "agent-env",
     "hermes-kit",
     "gemini-chrome-autoinstall",
   ]
@@ -88,20 +89,24 @@ const BADGE_DIR = "assets/badges";
 const BADGE_STYLE = "flat-square";
 const STARS_BADGE_COLOR = "58A6FF";
 const VERSION_BADGE_COLOR = "00c4b4";
-const RELEASE_BADGE_REPOS = [`${PROFILE_USERNAME}/gemini-chrome-autoinstall`];
+const RELEASE_BADGE_REPOS = [
+  `${PROFILE_USERNAME}/glossa`,
+  `${PROFILE_USERNAME}/typepilot`,
+  `${PROFILE_USERNAME}/gemini-chrome-autoinstall`,
+];
 const NPM_BADGE_PACKAGES = ["sideby"];
 
 const SKILL_OF_WEEK_REPO =
   process.env.SKILL_OF_WEEK_REPO || `${PROFILE_USERNAME}/adonis-skills`;
 
-const AGENT_HOSTS = ["Claude Code", "Codex", "Cursor", "Hermes"];
+const AGENT_HOSTS = ["Claude Code", "Codex", "Grok Build", "Cursor", "Hermes"];
 
 // Only `skills/<name>/SKILL.md` counts as a published skill; copies under
 // `.agents/` or `.claude/` are repo-internal tooling.
 const PUBLISHED_SKILL_PATH = /^skills\/[^/]+\/SKILL\.md$/;
 
-// Sync exports, profile refreshes and merges say nothing about shipped work.
-const NOISE_COMMIT = /(^|\s)chore\((sync|profile)\):|^Merge /;
+// Sync exports, profile refreshes, starsieve publishes and merges say nothing about shipped work.
+const NOISE_COMMIT = /(^|\s)chore\((sync|profile)\):|^Merge |^starsieve:\s*publish\b/i;
 
 const FALLBACK_REPOS = (process.env.FALLBACK_REPOS || "")
   .split(",")
@@ -110,7 +115,7 @@ const FALLBACK_REPOS = (process.env.FALLBACK_REPOS || "")
 
 const BLOCKED_REPOS = new Set(
   (process.env.BLOCKED_REPOS ||
-    `${PROFILE_USERNAME}/adonis-github-profile,${PROFILE_USERNAME}/${PROFILE_USERNAME}`)
+    `${PROFILE_USERNAME}/adonis-github-profile,${PROFILE_USERNAME}/${PROFILE_USERNAME},${PROFILE_USERNAME}/stars,${PROFILE_USERNAME}/agent-plugin-public`)
     .split(",")
     .map((item) => item.trim().toLowerCase())
     .filter(Boolean),

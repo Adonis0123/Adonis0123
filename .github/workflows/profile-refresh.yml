@@ -35,9 +35,9 @@ jobs:
         env:
           PROFILE_USERNAME: Adonis0123
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          RECENT_REPO_COUNT: "2"
+          RECENT_REPO_COUNT: "3"
           FALLBACK_REPOS: ""
-          BLOCKED_REPOS: Adonis0123/Adonis0123,Adonis0123/nookmark
+          BLOCKED_REPOS: Adonis0123/Adonis0123,Adonis0123/nookmark,Adonis0123/stars,Adonis0123/agent-plugin-public
         run: node scripts/select-recent-repos.mjs
 
       # fail_on_error throws before the card is written, so a failed fetch keeps
