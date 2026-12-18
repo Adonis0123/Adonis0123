@@ -2,12 +2,12 @@
 
 <p align="center">
   Frontend engineer based in Shenzhen (React · TypeScript).<br />
-  Mostly building CLI tools, reusable skills, and everyday workflows for coding agents.
+  Building CLI tools and workflows for coding agents, plus native macOS &amp; Windows utilities.
 </p>
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <b>43</b> published skills · runs in Claude Code · Codex · Cursor · Hermes · <b>420</b> public commits in the last 30 days
+  <b>43</b> published skills · runs in Claude Code · Codex · Cursor · Hermes · <b>468</b> public commits in the last 30 days
 </p>
 <!-- PROFILE_STATS:END -->
 
@@ -17,7 +17,7 @@
 
 <a href="https://www.npmjs.com/package/sideby"><img src="./assets/badges/sideby-npm.svg" alt="npm version" /></a> <a href="https://github.com/Adonis0123/sideby/stargazers"><img src="./assets/badges/sideby-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/sideby/commits"><img src="./assets/badges/sideby-last-commit.svg" alt="Last commit" /></a>
 
-Run work, personal and API-key accounts at the same time, without their configs drifting apart: Claude Code, Codex, Grok Build and pi, plus quota for Antigravity. Each account gets its own directory and terminal, while skills, hooks and settings stay linked to your main account; `sideby doctor --fix` repairs drift. One local panel and a macOS menu bar show every account's 5-hour and weekly quota, and `sideby next` starts the account with the most left. It never reads, prints or sends a credential value.
+Run work, personal and API-key accounts at the same time, without their configs drifting apart: Claude Code, Codex, Grok Build, pi and Antigravity CLI. Each account gets its own directory and terminal, while skills, hooks and settings stay linked to your main account; `sideby doctor --fix` repairs drift. One local panel and a macOS menu bar show every account's 5-hour and weekly quota, and `sideby next` starts the account with the most left. It never reads, prints or sends a credential value.
 
 ```bash
 npm i -g sideby && sideby new claude work && sideby ui --background
@@ -37,13 +37,27 @@ npm i -g sideby && sideby new claude work && sideby ui --background
 
 <a href="https://github.com/Adonis0123/glossa/stargazers"><img src="./assets/badges/glossa-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/glossa/commits"><img src="./assets/badges/glossa-last-commit.svg" alt="Last commit" /></a>
 
-A macOS menu bar app for selecting words from screenshots and translating text in place. Capture a rail ticket, click the booking code, and press Return to copy just that code.
+A native translator for Windows and macOS with F5 word lookup in context, in-place screenshot translation, on-device OCR, and offline language packs. Capture a rail ticket, click the booking code, and press Enter/Return to copy just that code.
 
-[Install](https://github.com/Adonis0123/glossa#install) · [Shortcuts](https://github.com/Adonis0123/glossa#shortcuts) · [简体中文](https://github.com/Adonis0123/glossa/blob/main/README.zh-CN.md)
+[Windows](https://github.com/Adonis0123/glossa#windows-install) · [macOS](https://github.com/Adonis0123/glossa#macos-install) · [Shortcuts](https://github.com/Adonis0123/glossa#shortcuts) · [简体中文](https://github.com/Adonis0123/glossa/blob/main/README.zh-CN.md)
 
 <p>
   <a href="https://github.com/Adonis0123/glossa">
     <img width="640" src="https://raw.githubusercontent.com/Adonis0123/glossa/refs/heads/main/docs/images/select-en.jpg" alt="A red train beside a glacier lake on a Vancouver to Jasper ticket, with Glossa highlighting only the booking code MAPLE42" />
+  </a>
+</p>
+
+### [TypePilot](https://github.com/Adonis0123/typepilot)
+
+<a href="https://github.com/Adonis0123/typepilot/stargazers"><img src="./assets/badges/typepilot-stars.svg" alt="Stars" /></a> <a href="https://github.com/Adonis0123/typepilot/commits"><img src="./assets/badges/typepilot-last-commit.svg" alt="Last commit" /></a>
+
+A native input method switcher for Windows and macOS that remembers your input source per app — and lets you use English in Chrome's address bar while keeping Chinese on web pages. Built with a shared Rust core, zero polling, and an independent settings window.
+
+[Windows](https://github.com/Adonis0123/typepilot#windows) · [macOS](https://github.com/Adonis0123/typepilot#macos) · [Releases](https://github.com/Adonis0123/typepilot/releases) · [简体中文](https://github.com/Adonis0123/typepilot/blob/main/README.zh-CN.md)
+
+<p>
+  <a href="https://github.com/Adonis0123/typepilot">
+    <img width="640" src="https://raw.githubusercontent.com/Adonis0123/typepilot/main/docs/images/typepilot.png" alt="TypePilot showing per-app input source rules with separate Chrome address bar and web page settings" />
   </a>
 </p>
 
@@ -107,10 +121,10 @@ curl -fsSL https://raw.githubusercontent.com/Adonis0123/gemini-chrome-autoinstal
 A different skill from [adonis-skills](https://github.com/Adonis0123/adonis-skills) every week.
 
 <!-- SKILL_OF_WEEK:START -->
-**[decision-first-technical-writing](https://github.com/Adonis0123/adonis-skills/tree/HEAD/skills/decision-first-technical-writing)** — Create, rewrite, or review internal technical design documents after decisions are settled or while proposals and open questions are explicitly labeled.
+**[delete-comment](https://github.com/Adonis0123/adonis-skills/tree/HEAD/skills/delete-comment)** — Audit code comments (tautology/stale/excuse/decision/directive), prune noise, move decisions to ADRs, add comment ratchet.
 
 ```bash
-npx skills add adonis0123/adonis-skills --skill decision-first-technical-writing
+npx skills add adonis0123/adonis-skills --skill delete-comment
 ```
 <!-- SKILL_OF_WEEK:END -->
 
@@ -119,11 +133,11 @@ npx skills add adonis0123/adonis-skills --skill decision-first-technical-writing
 My latest public commits, refreshed weekly.
 
 <!-- SHIPPED_THIS_WEEK:START -->
-- `sideby` [🔖 chore(release): v0.68.0](https://github.com/Adonis0123/sideby/commit/674f07e26e839543a3cfe32c1f2fd86d96b7155d) · 2026-12-14
-- `sideby` [✨ feat(unattended): keep one card per matter and no pending decisions from evals](https://github.com/Adonis0123/sideby/commit/3b4b188e705e6eea78bbb4728c5d9f0cdcbd7139) · 2026-12-14
-- `sideby` [🔖 chore(release): v0.67.0](https://github.com/Adonis0123/sideby/commit/3be7fa90588c341effe102ced0d00edf0578732e) · 2026-12-14
-- `sideby` [✨ feat(unattended): show urgent Pending Decisions in a short list with a Pending Summary](https://github.com/Adonis0123/sideby/commit/5c8394024f47719dd921a10c3652d6a7925c8441) · 2026-12-14
-- `agent-plugin-public` [✨ feat: update the adonis-public plugin generated by agent-env](https://github.com/Adonis0123/agent-plugin-public/commit/afed752bd8391a2d44cec1c8c6714c5f99ea499b) · 2026-12-14
+- `typepilot` [♻️ refactor: separate platform sources and share the panel model](https://github.com/Adonis0123/typepilot/commit/2b1a377274eb26b36f3673d53c0d494eb4c84c53) · 2026-12-18
+- `adonis-skills` [📝 docs: remove catalog context, product brief, and UI contract](https://github.com/Adonis0123/adonis-skills/commit/177924344ac99424888074ece2f8d37a993fec44) · 2026-12-18
+- `stars` [starsieve: publish 2026-12-18 (507 public Items) (#14)](https://github.com/Adonis0123/stars/commit/e08b128e6f5f330361c0dce6ecfff39f94c91afe) · 2026-12-18
+- `typepilot` [✨ feat(windows): add startup and update controls to settings](https://github.com/Adonis0123/typepilot/commit/736df81ac55d9a19a0bf3f835a6f62d717d0bafd) · 2026-12-18
+- `glossa` [✨ feat(windows): verify and apply signed updates automatically](https://github.com/Adonis0123/glossa/commit/b96d78366c883fff1139d4786baaf5c054d951a7) · 2026-12-18
 <!-- SHIPPED_THIS_WEEK:END -->
 
 ## More Projects
@@ -131,8 +145,8 @@ My latest public commits, refreshed weekly.
 Auto-selected every week from my most recently pushed public repositories.
 
 <!-- RECENT_REPOS:START -->
-- **[stars](https://github.com/Adonis0123/stars)** - My GitHub stars and tech posts from X, sorted by starsieve (Last update: 2026-12-14)
-- **[starsieve](https://github.com/Adonis0123/starsieve)** - Sort your GitHub stars and X likes/bookmarks into a browsable collection; any agent can be the classifier (Last update: 2026-12-10)
+- **[stars](https://github.com/Adonis0123/stars)** - My GitHub stars and tech posts from X, sorted by starsieve (Tech: `ai-agents`, `awesome-list`, `developer-tools`, `github-stars` | Last update: 2026-12-18)
+- **[npm-release-guide](https://github.com/Adonis0123/npm-release-guide)** - Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文) (Tech: `agent-skills`, `claude-code-plugin`, `npm`, `npm-publish`, `semantic-versioning` | Last update: 2026-12-16)
 <!-- RECENT_REPOS:END -->
 
 ## Latest Releases
@@ -140,23 +154,24 @@ Auto-selected every week from my most recently pushed public repositories.
 The newest release of each featured project, refreshed weekly.
 
 <!-- LATEST_RELEASES:START -->
-- **[sideby](https://github.com/Adonis0123/sideby)** [v0.68.0](https://github.com/Adonis0123/sideby/releases/tag/v0.68.0) · 2026-12-14
-- **[glossa](https://github.com/Adonis0123/glossa)** [v0.1.0](https://github.com/Adonis0123/glossa/releases/tag/v0.1.0) · 2026-12-14
-- **[gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)** [v0.6.10](https://github.com/Adonis0123/gemini-chrome-autoinstall/releases/tag/v0.6.10) · 2026-11-26
+- **[gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)** [v0.6.11](https://github.com/Adonis0123/gemini-chrome-autoinstall/releases/tag/v0.6.11) · 2026-12-16
+- **[sideby](https://github.com/Adonis0123/sideby)** [v0.69.1](https://github.com/Adonis0123/sideby/releases/tag/v0.69.1) · 2026-12-16
+- **[glossa](https://github.com/Adonis0123/glossa)** [v0.6.0](https://github.com/Adonis0123/glossa/releases/tag/v0.6.0) · 2026-12-16
+- **[typepilot](https://github.com/Adonis0123/typepilot)** [v0.1.0](https://github.com/Adonis0123/typepilot/releases/tag/v0.1.0) · 2026-12-16
 - **[agent-env](https://github.com/Adonis0123/agent-env)** [v0.1.0](https://github.com/Adonis0123/agent-env/releases/tag/v0.1.0) · 2026-11-10
 <!-- LATEST_RELEASES:END -->
 
 ## About Me
 
 - Day job: frontend engineering with React, TypeScript, and Next.js.
-- Side focus: multi-account management, environment sync, reusable skills, and browser/CLI utilities for coding agents (Claude Code, Codex, Grok Build, Cursor, and Hermes).
+- Side focus: coding-agent workflows (multi-account management, environment sync, reusable skills for Claude Code, Codex, Grok Build, Cursor, and Hermes) and native macOS / Windows desktop utilities ([Glossa](https://github.com/Adonis0123/glossa), [TypePilot](https://github.com/Adonis0123/typepilot)).
 - Notes & write-ups: [TIL Garden](https://adonis-til.mintlify.app).
 
 ## Tech Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,vite,electron,githubactions,docker,vercel&theme=light" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Vite, Electron, GitHub Actions, Docker, Vercel" />
+    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,vite,rust,swift,electron,githubactions,docker,vercel&theme=light" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Vite, Rust, Swift, Electron, GitHub Actions, Docker, Vercel" />
   </a>
 </p>
 
@@ -165,18 +180,18 @@ The newest release of each featured project, refreshed weekly.
 
 ### AI Agent Tooling
 
-- Claude Code, Codex, Cursor, Grok Build, Hermes Agent
+- Claude Code, Codex, Cursor, Grok Build, Antigravity, Hermes Agent
 - Agent skills (`SKILL.md`), plugins, MCP servers
 
 ### Languages & Markup
 
-- HTML, CSS, JavaScript, TypeScript
-- Sass, Markdown, SVG, Regex
+- TypeScript, JavaScript, Rust, Swift
+- HTML, CSS, Sass, Markdown, SVG, Regex
 
 ### Frameworks & Build
 
 - React, Next.js, Astro, Tailwind CSS
-- Electron, Vite, Webpack, Express
+- SwiftUI, Native Shell, Electron, Vite, Webpack, Express
 
 ### Runtime & Tools
 

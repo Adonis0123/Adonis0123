@@ -62,6 +62,7 @@ const FEATURED_REPOS = (process.env.FIXED_FEATURED_REPOS ||
   [
     "sideby",
     "glossa",
+    "typepilot",
     "agent-env",
     "adonis-skills",
     "hermes-kit",

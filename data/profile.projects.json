@@ -4,15 +4,26 @@
     "repo": "Adonis0123/stars",
     "demo": null,
     "summary": "My GitHub stars and tech posts from X, sorted by starsieve",
-    "tech": [],
-    "updatedAt": "2026-12-14T00:19:02.000Z"
+    "tech": [
+      "ai-agents",
+      "awesome-list",
+      "developer-tools",
+      "github-stars"
+    ],
+    "updatedAt": "2026-12-18T00:18:56.000Z"
   },
   {
-    "name": "starsieve",
-    "repo": "Adonis0123/starsieve",
+    "name": "npm-release-guide",
+    "repo": "Adonis0123/npm-release-guide",
     "demo": null,
-    "summary": "Sort your GitHub stars and X likes/bookmarks into a browsable collection; any agent can be the classifier",
-    "tech": [],
-    "updatedAt": "2026-12-10T09:37:24.000Z"
+    "summary": "Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文)",
+    "tech": [
+      "agent-skills",
+      "claude-code-plugin",
+      "npm",
+      "npm-publish",
+      "semantic-versioning"
+    ],
+    "updatedAt": "2026-12-16T13:36:24.000Z"
   }
 ]

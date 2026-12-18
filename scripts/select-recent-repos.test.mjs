@@ -33,6 +33,7 @@ describe("isQualityCandidate", () => {
     for (const name of [
       "sideby",
       "glossa",
+      "typepilot",
       "agent-env",
       "adonis-skills",
       "hermes-kit",
