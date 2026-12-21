@@ -7,7 +7,7 @@
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <b>44</b> published skills · runs in Claude Code · Codex · Grok Build · Cursor · Hermes · <b>480</b> public commits in the last 30 days
+  <b>44</b> published skills · runs in Claude Code · Codex · Grok Build · Cursor · Hermes · <b>514</b> public commits in the last 30 days
 </p>
 <!-- PROFILE_STATS:END -->
 
@@ -127,11 +127,11 @@ npx skills add adonis0123/adonis-skills --skill weekly-report
 My latest public commits, refreshed weekly.
 
 <!-- SHIPPED_THIS_WEEK:START -->
-- `sideby` [🐛 fix(agy): handle Orca isolated slots and discovery probes in sideby run](https://github.com/Adonis0123/sideby/commit/7f01be7127152c6eadab984ee873e804b44bf4cb) · 2026-12-18
-- `glossa` [✨ feat(windows): add retranslation, local image opening, and capture fixes](https://github.com/Adonis0123/glossa/commit/61c434345a8e7bd6023b1d1451ca1fefdf0ffb84) · 2026-12-18
-- `orca-bots` [✨ feat(install): auto-replace Orca starter templates and document bot setup](https://github.com/Adonis0123/orca-bots/commit/d1d63b5ab24d666bb049d70526442a2e25b4bed4) · 2026-12-18
-- `adonis-skills` [✨ feat(github-repo-launch): add open-source GitHub repo launch and audit skill](https://github.com/Adonis0123/adonis-skills/commit/b884c1925b0847b44669c2eb0e6a456e623f8e07) · 2026-12-18
-- `glossa` [✨ feat(macos): retranslate text and images and improve capture and setup](https://github.com/Adonis0123/glossa/commit/7a693abe662107b50765199e1f61d2536446cc78) · 2026-12-18
+- `glossa` [🐛 fix(ci): stop cloc from counting the home-path regex as a comment](https://github.com/Adonis0123/glossa/commit/da41a9532537a9e6fd1cb35691927801dc02c1e2) · 2026-12-21
+- `glossa` [🔥 docs: remove agent docs that failed the ablation prune rule](https://github.com/Adonis0123/glossa/commit/75426fae3a2b7de200703962c46003815ad3c467) · 2026-12-21
+- `glossa` [📝 docs(agents): keep only rules that no check catches](https://github.com/Adonis0123/glossa/commit/7cad8ea231c5463777222c6294f773cf8d62fff5) · 2026-12-21
+- `glossa` [👷 ci: enforce agent rules with a lint and one check entry point](https://github.com/Adonis0123/glossa/commit/9fc211c589c37cbc8cb86bd5346e7c80a7ff218c) · 2026-12-21
+- `typepilot` [♻️ refactor: replace agent-facing prose with guardrail checks](https://github.com/Adonis0123/typepilot/commit/d99e67a109cbabda06ba5ec391d44ce781c08d62) · 2026-12-21
 <!-- SHIPPED_THIS_WEEK:END -->
 
 ## More Projects
@@ -139,9 +139,9 @@ My latest public commits, refreshed weekly.
 Auto-selected every week from my most recently pushed public repositories.
 
 <!-- RECENT_REPOS:START -->
-- **[orca-bots](https://github.com/Adonis0123/orca-bots)** - Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow. (Tech: `agent-skills`, `ai-agents`, `claude-code`, `codex`, `coding-agents` | Last update: 2026-12-18)
+- **[orca-bots](https://github.com/Adonis0123/orca-bots)** - Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow. (Tech: `agent-skills`, `ai-agents`, `claude-code`, `codex`, `coding-agents` | Last update: 2026-12-20)
+- **[deskset](https://github.com/Adonis0123/deskset)** - Restore macOS apps to their saved displays and Spaces after login or reconnecting a monitor. (Tech: `cli`, `hammerspoon`, `macos`, `macos-spaces`, `multiple-monitors` | Last update: 2026-12-19)
 - **[npm-release-guide](https://github.com/Adonis0123/npm-release-guide)** - Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文) (Tech: `agent-skills`, `claude-code-plugin`, `npm`, `npm-publish`, `semantic-versioning` | Last update: 2026-12-16)
-- **[macos-app-kit](https://github.com/Adonis0123/macos-app-kit)** - Reusable Golden Path skills & scripts for building, signing, previewing, and releasing native macOS apps outside Xcode (Tech: `agent-skills`, `claude-code-plugin`, `code-signing`, `homebrew-cask`, `macos` | Last update: 2026-12-16)
 <!-- RECENT_REPOS:END -->
 
 ## Latest Releases
@@ -149,10 +149,10 @@ Auto-selected every week from my most recently pushed public repositories.
 The newest release of each featured project, refreshed weekly.
 
 <!-- LATEST_RELEASES:START -->
-- **[glossa](https://github.com/Adonis0123/glossa)** [v0.7.0](https://github.com/Adonis0123/glossa/releases/tag/v0.7.0) · 2026-12-18
+- **[sideby](https://github.com/Adonis0123/sideby)** [v0.69.5](https://github.com/Adonis0123/sideby/releases/tag/v0.69.5) · 2026-12-20
+- **[glossa](https://github.com/Adonis0123/glossa)** [v0.8.1](https://github.com/Adonis0123/glossa/releases/tag/v0.8.1) · 2026-12-20
 - **[typepilot](https://github.com/Adonis0123/typepilot)** [v0.2.0](https://github.com/Adonis0123/typepilot/releases/tag/v0.2.0) · 2026-12-18
 - **[gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)** [v0.6.11](https://github.com/Adonis0123/gemini-chrome-autoinstall/releases/tag/v0.6.11) · 2026-12-16
-- **[sideby](https://github.com/Adonis0123/sideby)** [v0.69.1](https://github.com/Adonis0123/sideby/releases/tag/v0.69.1) · 2026-12-16
 - **[motion-craft-lab](https://github.com/Adonis0123/motion-craft-lab)** [v0.1.0](https://github.com/Adonis0123/motion-craft-lab/releases/tag/v0.1.0) · 2026-12-10
 <!-- LATEST_RELEASES:END -->
 

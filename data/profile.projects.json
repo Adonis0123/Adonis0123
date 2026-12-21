@@ -11,7 +11,21 @@
       "codex",
       "coding-agents"
     ],
-    "updatedAt": "2026-12-18T13:19:24.000Z"
+    "updatedAt": "2026-12-20T01:40:08.000Z"
+  },
+  {
+    "name": "deskset",
+    "repo": "Adonis0123/deskset",
+    "demo": null,
+    "summary": "Restore macOS apps to their saved displays and Spaces after login or reconnecting a monitor.",
+    "tech": [
+      "cli",
+      "hammerspoon",
+      "macos",
+      "macos-spaces",
+      "multiple-monitors"
+    ],
+    "updatedAt": "2026-12-19T12:17:38.000Z"
   },
   {
     "name": "npm-release-guide",
@@ -26,19 +40,5 @@
       "semantic-versioning"
     ],
     "updatedAt": "2026-12-16T13:36:24.000Z"
-  },
-  {
-    "name": "macos-app-kit",
-    "repo": "Adonis0123/macos-app-kit",
-    "demo": null,
-    "summary": "Reusable Golden Path skills & scripts for building, signing, previewing, and releasing native macOS apps outside Xcode",
-    "tech": [
-      "agent-skills",
-      "claude-code-plugin",
-      "code-signing",
-      "homebrew-cask",
-      "macos"
-    ],
-    "updatedAt": "2026-12-16T09:27:16.000Z"
   }
 ]
