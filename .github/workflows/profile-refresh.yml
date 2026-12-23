@@ -8,12 +8,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   refresh-recent-repositories:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -22,10 +27,13 @@ jobs:
         with:
           version: 10
 
+      # Keep `cache: pnpm` disabled: github-readme-stats-action runs its own
+      # pnpm/action-setup, which alters the pnpm store path and makes the Post
+      # Setup Node.js cache save step fail with Path Validation Error.
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "24"
 
       # postinstall exits early under CI via is-ci, so this only installs packages.
       - name: Install dependencies
