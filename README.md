@@ -7,7 +7,7 @@
 
 <!-- PROFILE_STATS:START -->
 <p align="center">
-  <b>44</b> published skills · runs in Claude Code · Codex · Grok Build · Cursor · Hermes · <b>514</b> public commits in the last 30 days
+  <b>44</b> published skills · runs in Claude Code · Codex · Grok Build · Cursor · Hermes · <b>651</b> public commits in the last 30 days
 </p>
 <!-- PROFILE_STATS:END -->
 
@@ -115,10 +115,10 @@ flowchart LR
 A different skill from [adonis-skills](https://github.com/Adonis0123/adonis-skills) every week.
 
 <!-- SKILL_OF_WEEK:START -->
-**[weekly-report](https://github.com/Adonis0123/adonis-skills/tree/HEAD/skills/weekly-report)** — Generate structured weekly reports from Git commit history across one or multiple repositories.
+**[workflow-gate](https://github.com/Adonis0123/adonis-skills/tree/HEAD/skills/workflow-gate)** — Route non-trivial coding tasks to the right workflow (debug/plan/challenge/goal/review/completion-loop); skip trivial edits and matched named skills.
 
 ```bash
-npx skills add adonis0123/adonis-skills --skill weekly-report
+npx skills add adonis0123/adonis-skills --skill workflow-gate
 ```
 <!-- SKILL_OF_WEEK:END -->
 
@@ -127,11 +127,11 @@ npx skills add adonis0123/adonis-skills --skill weekly-report
 My latest public commits, refreshed weekly.
 
 <!-- SHIPPED_THIS_WEEK:START -->
-- `glossa` [🐛 fix(ci): stop cloc from counting the home-path regex as a comment](https://github.com/Adonis0123/glossa/commit/da41a9532537a9e6fd1cb35691927801dc02c1e2) · 2026-12-21
-- `glossa` [🔥 docs: remove agent docs that failed the ablation prune rule](https://github.com/Adonis0123/glossa/commit/75426fae3a2b7de200703962c46003815ad3c467) · 2026-12-21
-- `glossa` [📝 docs(agents): keep only rules that no check catches](https://github.com/Adonis0123/glossa/commit/7cad8ea231c5463777222c6294f773cf8d62fff5) · 2026-12-21
-- `glossa` [👷 ci: enforce agent rules with a lint and one check entry point](https://github.com/Adonis0123/glossa/commit/9fc211c589c37cbc8cb86bd5346e7c80a7ff218c) · 2026-12-21
-- `typepilot` [♻️ refactor: replace agent-facing prose with guardrail checks](https://github.com/Adonis0123/typepilot/commit/d99e67a109cbabda06ba5ec391d44ce781c08d62) · 2026-12-21
+- `sideby` [🔖 chore(release): v0.86.0](https://github.com/Adonis0123/sideby/commit/9221a1c70125ad4a7dcc38dc34d50c94fe08a344) · 2026-12-28
+- `sideby` [🔖 chore(release): prepare v0.86.0](https://github.com/Adonis0123/sideby/commit/30c4d091282620564fa8b6e827afddfca2be9f1e) · 2026-12-28
+- `sideby` [✨ feat(handoff): go on in the next account inside an Orca Claude chat](https://github.com/Adonis0123/sideby/commit/69ad2b9df60019992a809cf373214142445848c9) · 2026-12-28
+- `sideby` [🔖 chore(release): v0.85.1](https://github.com/Adonis0123/sideby/commit/0beca3ceb06ee9eae17e251f9851c31cb2ee1a95) · 2026-12-28
+- `sideby` [🔖 chore(release): prepare v0.85.1](https://github.com/Adonis0123/sideby/commit/bb6c6e7bb6cebcb361d25b6794e063b8365fb27d) · 2026-12-28
 <!-- SHIPPED_THIS_WEEK:END -->
 
 ## More Projects
@@ -139,9 +139,9 @@ My latest public commits, refreshed weekly.
 Auto-selected every week from my most recently pushed public repositories.
 
 <!-- RECENT_REPOS:START -->
-- **[orca-bots](https://github.com/Adonis0123/orca-bots)** - Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow. (Tech: `agent-skills`, `ai-agents`, `claude-code`, `codex`, `coding-agents` | Last update: 2026-12-20)
-- **[deskset](https://github.com/Adonis0123/deskset)** - Restore macOS apps to their saved displays and Spaces after login or reconnecting a monitor. (Tech: `cli`, `hammerspoon`, `macos`, `macos-spaces`, `multiple-monitors` | Last update: 2026-12-19)
-- **[npm-release-guide](https://github.com/Adonis0123/npm-release-guide)** - Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文) (Tech: `agent-skills`, `claude-code-plugin`, `npm`, `npm-publish`, `semantic-versioning` | Last update: 2026-12-16)
+- **[desk-veil](https://github.com/Adonis0123/desk-veil)** - Black out every macOS display while keeping the session unlocked and awake for local AI agents. (Tech: `ai-agents`, `apple-silicon`, `ddc-ci`, `macos`, `menubar-app` | Last update: 2026-12-28)
+- **[deskset](https://github.com/Adonis0123/deskset)** - Restore macOS apps to their saved displays and Spaces after login or reconnecting a monitor. (Tech: `cli`, `hammerspoon`, `macos`, `macos-spaces`, `multiple-monitors` | Last update: 2026-12-28)
+- **[orca-bots](https://github.com/Adonis0123/orca-bots)** - Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow. (Tech: `agent-skills`, `ai-agents`, `claude-code`, `codex`, `coding-agents` | Last update: 2026-12-28)
 <!-- RECENT_REPOS:END -->
 
 ## Latest Releases
@@ -149,8 +149,8 @@ Auto-selected every week from my most recently pushed public repositories.
 The newest release of each featured project, refreshed weekly.
 
 <!-- LATEST_RELEASES:START -->
-- **[sideby](https://github.com/Adonis0123/sideby)** [v0.69.5](https://github.com/Adonis0123/sideby/releases/tag/v0.69.5) · 2026-12-20
-- **[glossa](https://github.com/Adonis0123/glossa)** [v0.8.1](https://github.com/Adonis0123/glossa/releases/tag/v0.8.1) · 2026-12-20
+- **[sideby](https://github.com/Adonis0123/sideby)** [v0.86.0](https://github.com/Adonis0123/sideby/releases/tag/v0.86.0) · 2026-12-28
+- **[glossa](https://github.com/Adonis0123/glossa)** [v0.12.3](https://github.com/Adonis0123/glossa/releases/tag/v0.12.3) · 2026-12-28
 - **[typepilot](https://github.com/Adonis0123/typepilot)** [v0.2.0](https://github.com/Adonis0123/typepilot/releases/tag/v0.2.0) · 2026-12-18
 - **[gemini-chrome-autoinstall](https://github.com/Adonis0123/gemini-chrome-autoinstall)** [v0.6.11](https://github.com/Adonis0123/gemini-chrome-autoinstall/releases/tag/v0.6.11) · 2026-12-16
 - **[motion-craft-lab](https://github.com/Adonis0123/motion-craft-lab)** [v0.1.0](https://github.com/Adonis0123/motion-craft-lab/releases/tag/v0.1.0) · 2026-12-10

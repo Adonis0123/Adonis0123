@@ -1,17 +1,17 @@
 [
   {
-    "name": "orca-bots",
-    "repo": "Adonis0123/orca-bots",
+    "name": "desk-veil",
+    "repo": "Adonis0123/desk-veil",
     "demo": null,
-    "summary": "Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow.",
+    "summary": "Black out every macOS display while keeping the session unlocked and awake for local AI agents.",
     "tech": [
-      "agent-skills",
       "ai-agents",
-      "claude-code",
-      "codex",
-      "coding-agents"
+      "apple-silicon",
+      "ddc-ci",
+      "macos",
+      "menubar-app"
     ],
-    "updatedAt": "2026-12-20T01:40:08.000Z"
+    "updatedAt": "2026-12-28T08:26:22.000Z"
   },
   {
     "name": "deskset",
@@ -25,20 +25,20 @@
       "macos-spaces",
       "multiple-monitors"
     ],
-    "updatedAt": "2026-12-19T12:17:38.000Z"
+    "updatedAt": "2026-12-28T03:38:13.000Z"
   },
   {
-    "name": "npm-release-guide",
-    "repo": "Adonis0123/npm-release-guide",
+    "name": "orca-bots",
+    "repo": "Adonis0123/orca-bots",
     "demo": null,
-    "summary": "Publish npm packages without getting stuck on two-factor prompts: an agent skill and a plain-language guide (EN/中文)",
+    "summary": "Open-source persona bot blueprints for Orca with SHA-pinned upstream skills, zero-secret tool declarations, and a reusable persona creation workflow.",
     "tech": [
       "agent-skills",
-      "claude-code-plugin",
-      "npm",
-      "npm-publish",
-      "semantic-versioning"
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents"
     ],
-    "updatedAt": "2026-12-16T13:36:24.000Z"
+    "updatedAt": "2026-12-28T01:40:17.000Z"
   }
 ]
